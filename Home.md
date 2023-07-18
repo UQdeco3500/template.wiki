@@ -6,6 +6,6 @@ We expect to see:
 * [Proposal](proposal)
 * [Stand-up One](standup_1)
 * [Stand-up Two](standup_2)
-* [Design Overview] (design_overview)
+* [Design Overview](design_overview)
 
 Structure the rest of the WIKI as best suits your project.
