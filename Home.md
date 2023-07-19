@@ -7,5 +7,6 @@ We expect to see:
 * [Stand-up One](standup_1)
 * [Stand-up Two](standup_2)
 * [Design Overview](design_overview)
+* [Ethical Considerations](ethics)
 
 Structure the rest of the WIKI as best suits your project.
